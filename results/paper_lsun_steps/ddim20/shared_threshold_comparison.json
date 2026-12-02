@@ -1,0 +1,113 @@
+{
+  "shared_threshold": 0.38889339566230774,
+  "runs": [
+    {
+      "seed": 0,
+      "threshold": 0.5054966807365417,
+      "test": {
+        "ADM": {
+          "original": 0.69,
+          "calibrated": 0.69,
+          "shared": 0.75
+        },
+        "DDPM": {
+          "original": 0.6,
+          "calibrated": 0.59,
+          "shared": 0.64
+        },
+        "iDDPM": {
+          "original": 0.77,
+          "calibrated": 0.75,
+          "shared": 0.78
+        },
+        "PNDM": {
+          "original": 0.48,
+          "calibrated": 0.47,
+          "shared": 0.48
+        },
+        "SDv1": {
+          "original": 0.47,
+          "calibrated": 0.47,
+          "shared": 0.55
+        },
+        "LDM": {
+          "original": 0.65,
+          "calibrated": 0.65,
+          "shared": 0.63
+        }
+      }
+    },
+    {
+      "seed": 1,
+      "threshold": 0.38889339566230774,
+      "test": {
+        "ADM": {
+          "original": 0.67,
+          "calibrated": 0.74,
+          "shared": 0.74
+        },
+        "DDPM": {
+          "original": 0.62,
+          "calibrated": 0.63,
+          "shared": 0.63
+        },
+        "iDDPM": {
+          "original": 0.73,
+          "calibrated": 0.8,
+          "shared": 0.8
+        },
+        "PNDM": {
+          "original": 0.47,
+          "calibrated": 0.45,
+          "shared": 0.45
+        },
+        "SDv1": {
+          "original": 0.52,
+          "calibrated": 0.56,
+          "shared": 0.56
+        },
+        "LDM": {
+          "original": 0.7,
+          "calibrated": 0.73,
+          "shared": 0.73
+        }
+      }
+    },
+    {
+      "seed": 2,
+      "threshold": 0.21599136292934418,
+      "test": {
+        "ADM": {
+          "original": 0.64,
+          "calibrated": 0.71,
+          "shared": 0.67
+        },
+        "DDPM": {
+          "original": 0.56,
+          "calibrated": 0.62,
+          "shared": 0.59
+        },
+        "iDDPM": {
+          "original": 0.65,
+          "calibrated": 0.85,
+          "shared": 0.73
+        },
+        "PNDM": {
+          "original": 0.52,
+          "calibrated": 0.56,
+          "shared": 0.51
+        },
+        "SDv1": {
+          "original": 0.52,
+          "calibrated": 0.56,
+          "shared": 0.54
+        },
+        "LDM": {
+          "original": 0.58,
+          "calibrated": 0.6,
+          "shared": 0.6
+        }
+      }
+    }
+  ]
+}

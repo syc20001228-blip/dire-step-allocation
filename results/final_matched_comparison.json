@@ -1,0 +1,162 @@
+{
+  "protocol": "same 400 train / 100 validation / 100 test images; official initialization; seeds 0,1,2; 10 epochs",
+  "aligned_5_5": {
+    "seeds": [
+      {
+        "seed": 0,
+        "best_epoch": 8,
+        "val_auc": 0.9656,
+        "val_ap": 0.9599664690144021,
+        "test_auc": 0.9752000000000001,
+        "test_ap": 0.9730882718232735,
+        "test_acc": 0.92,
+        "test_f1": 0.9245283018867925,
+        "test_racc": 0.86,
+        "test_facc": 0.98
+      },
+      {
+        "seed": 1,
+        "best_epoch": 9,
+        "val_auc": 0.9748,
+        "val_ap": 0.9726441653804181,
+        "test_auc": 0.9732,
+        "test_ap": 0.9753370333723129,
+        "test_acc": 0.92,
+        "test_f1": 0.92,
+        "test_racc": 0.92,
+        "test_facc": 0.92
+      },
+      {
+        "seed": 2,
+        "best_epoch": 7,
+        "val_auc": 0.9504,
+        "val_ap": 0.928244399281208,
+        "test_auc": 0.97,
+        "test_ap": 0.9607967379795648,
+        "test_acc": 0.93,
+        "test_f1": 0.9306930693069307,
+        "test_racc": 0.92,
+        "test_facc": 0.94
+      }
+    ],
+    "aggregate": {
+      "val_auc": {
+        "mean": 0.9636,
+        "sample_std": 0.012322337440599478
+      },
+      "val_ap": {
+        "mean": 0.953618344558676,
+        "sample_std": 0.02287047923623771
+      },
+      "test_auc": {
+        "mean": 0.9728,
+        "sample_std": 0.0026229754097208415
+      },
+      "test_ap": {
+        "mean": 0.9697406810583837,
+        "sample_std": 0.007826865303170531
+      },
+      "test_acc": {
+        "mean": 0.9233333333333333,
+        "sample_std": 0.005773502691896262
+      },
+      "test_f1": {
+        "mean": 0.9250737903979077,
+        "sample_std": 0.0053673644451932775
+      },
+      "test_racc": {
+        "mean": 0.9,
+        "sample_std": 0.034641016151377574
+      },
+      "test_facc": {
+        "mean": 0.9466666666666667,
+        "sample_std": 0.030550504633038912
+      }
+    },
+    "latency_mean_s": 2.3329423599998336,
+    "latency_std_s": 0.05271312644015603
+  },
+  "aligned_20_20": {
+    "seeds": [
+      {
+        "seed": 0,
+        "best_epoch": 10,
+        "val_auc": 0.97,
+        "val_ap": 0.9705118041538257,
+        "test_auc": 0.9476,
+        "test_ap": 0.9477971187096961,
+        "test_acc": 0.82,
+        "test_f1": 0.8448275862068966,
+        "test_racc": 0.66,
+        "test_facc": 0.98
+      },
+      {
+        "seed": 1,
+        "best_epoch": 3,
+        "val_auc": 0.9692000000000001,
+        "val_ap": 0.9697540549167433,
+        "test_auc": 0.9596,
+        "test_ap": 0.9649071258685954,
+        "test_acc": 0.82,
+        "test_f1": 0.8421052631578947,
+        "test_racc": 0.68,
+        "test_facc": 0.96
+      },
+      {
+        "seed": 2,
+        "best_epoch": 10,
+        "val_auc": 0.9524,
+        "val_ap": 0.944643417053685,
+        "test_auc": 0.9503999999999999,
+        "test_ap": 0.9336201022857923,
+        "test_acc": 0.88,
+        "test_f1": 0.8888888888888888,
+        "test_racc": 0.8,
+        "test_facc": 0.96
+      }
+    ],
+    "aggregate": {
+      "val_auc": {
+        "mean": 0.9638666666666666,
+        "sample_std": 0.009938477415244912
+      },
+      "val_ap": {
+        "mean": 0.9616364253747514,
+        "sample_std": 0.0147212531676636
+      },
+      "test_auc": {
+        "mean": 0.9525333333333332,
+        "sample_std": 0.006278003929063249
+      },
+      "test_ap": {
+        "mean": 0.9487747822880279,
+        "sample_std": 0.015666407715938486
+      },
+      "test_acc": {
+        "mean": 0.84,
+        "sample_std": 0.03464101615137758
+      },
+      "test_f1": {
+        "mean": 0.85860724608456,
+        "sample_std": 0.026259972941579748
+      },
+      "test_racc": {
+        "mean": 0.7133333333333334,
+        "sample_std": 0.07571877794400365
+      },
+      "test_facc": {
+        "mean": 0.9666666666666667,
+        "sample_std": 0.011547005383792525
+      }
+    },
+    "latency_mean_s": 10.185689879999881,
+    "latency_std_s": 0.12045245479220722
+  },
+  "comparison": {
+    "speedup_20_20_over_5_5": 4.366027234380796,
+    "test_auc_mean_difference_5_5_minus_20_20": 0.020266666666666766,
+    "test_ap_mean_difference_5_5_minus_20_20": 0.020965898770355818,
+    "test_acc_mean_difference_5_5_minus_20_20": 0.08333333333333337,
+    "pareto_dominance": "aligned_5_5 is faster and has higher mean AUC, AP, and accuracy in this in-domain experiment"
+  }
+}

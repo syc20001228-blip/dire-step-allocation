@@ -1,0 +1,108 @@
+{
+  "RGB": {
+    "validation_threshold": 0.13933148980140686,
+    "test": {
+      "ADM": {
+        "auc": 0.826388888888889,
+        "ap": 0.8352244977244976,
+        "acc": 0.6666666666666666,
+        "f1": 0.5,
+        "racc": 1.0,
+        "facc": 0.3333333333333333,
+        "threshold": 0.5,
+        "real_count": 12,
+        "fake_count": 12,
+        "tn": 12,
+        "fp": 0,
+        "fn": 8,
+        "tp": 4,
+        "calibrated_correct": 19
+      },
+      "SDv1": {
+        "auc": 0.7083333333333334,
+        "ap": 0.7295039390434126,
+        "acc": 0.5416666666666666,
+        "f1": 0.15384615384615385,
+        "racc": 1.0,
+        "facc": 0.08333333333333333,
+        "threshold": 0.5,
+        "real_count": 12,
+        "fake_count": 12,
+        "tn": 12,
+        "fp": 0,
+        "fn": 11,
+        "tp": 1,
+        "calibrated_correct": 16
+      },
+      "LDM": {
+        "auc": 0.7013888888888888,
+        "ap": 0.7719636844636846,
+        "acc": 0.625,
+        "f1": 0.4,
+        "racc": 1.0,
+        "facc": 0.25,
+        "threshold": 0.5,
+        "real_count": 12,
+        "fake_count": 12,
+        "tn": 12,
+        "fp": 0,
+        "fn": 9,
+        "tp": 3,
+        "calibrated_correct": 15
+      }
+    }
+  },
+  "DIRE": {
+    "validation_threshold": 0.003907142207026482,
+    "test": {
+      "ADM": {
+        "auc": 0.5347222222222222,
+        "ap": 0.6305004973003694,
+        "acc": 0.5,
+        "f1": 0.0,
+        "racc": 1.0,
+        "facc": 0.0,
+        "threshold": 0.5,
+        "real_count": 12,
+        "fake_count": 12,
+        "tn": 12,
+        "fp": 0,
+        "fn": 12,
+        "tp": 0,
+        "calibrated_correct": 14
+      },
+      "SDv1": {
+        "auc": 0.75,
+        "ap": 0.7461808809525527,
+        "acc": 0.5,
+        "f1": 0.0,
+        "racc": 1.0,
+        "facc": 0.0,
+        "threshold": 0.5,
+        "real_count": 12,
+        "fake_count": 12,
+        "tn": 12,
+        "fp": 0,
+        "fn": 12,
+        "tp": 0,
+        "calibrated_correct": 14
+      },
+      "LDM": {
+        "auc": 0.8055555555555556,
+        "ap": 0.8693964338272119,
+        "acc": 0.5,
+        "f1": 0.0,
+        "racc": 1.0,
+        "facc": 0.0,
+        "threshold": 0.5,
+        "real_count": 12,
+        "fake_count": 12,
+        "tn": 12,
+        "fp": 0,
+        "fn": 12,
+        "tp": 0,
+        "calibrated_correct": 18
+      }
+    }
+  }
+}

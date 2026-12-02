@@ -1,0 +1,54 @@
+{
+  "seed": 46,
+  "archive_root": "DiffusionForensics/dire/test/lsun_bedroom/lsun_bedroom",
+  "sampling": "50 per class from first 200 distinct eligible archive entries, excluding pilot names",
+  "detector": "DiffusionForensics/checkpoints/lsun_adm.pth",
+  "results": {
+    "archive_native": {
+      "ADM": {
+        "accuracy": 1.0,
+        "real_accuracy": 1.0,
+        "fake_accuracy": 1.0,
+        "auc": 1.0,
+        "ap": 1.0
+      },
+      "SDv1": {
+        "accuracy": 1.0,
+        "real_accuracy": 1.0,
+        "fake_accuracy": 1.0,
+        "auc": 1.0,
+        "ap": 1.0
+      },
+      "LDM": {
+        "accuracy": 1.0,
+        "real_accuracy": 1.0,
+        "fake_accuracy": 1.0,
+        "auc": 1.0,
+        "ap": 1.0
+      }
+    },
+    "all_reencoded_jpeg95": {
+      "ADM": {
+        "accuracy": 0.5,
+        "real_accuracy": 1.0,
+        "fake_accuracy": 0.0,
+        "auc": 0.8828,
+        "ap": 0.8900740465359619
+      },
+      "SDv1": {
+        "accuracy": 0.5,
+        "real_accuracy": 1.0,
+        "fake_accuracy": 0.0,
+        "auc": 0.9656,
+        "ap": 0.9672818975350943
+      },
+      "LDM": {
+        "accuracy": 0.5,
+        "real_accuracy": 1.0,
+        "fake_accuracy": 0.0,
+        "auc": 0.9612,
+        "ap": 0.9602728749410047
+      }
+    }
+  }
+}

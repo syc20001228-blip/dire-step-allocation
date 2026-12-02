@@ -1,0 +1,9 @@
+__pycache__/
+.venv/
+external/
+runs/
+.idea/
+*.pth
+*.pt
+*.tar*
+.env*
